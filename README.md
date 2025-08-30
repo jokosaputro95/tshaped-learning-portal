@@ -39,8 +39,8 @@ tshaped-learning-portal/
 └─ docs/
    ├─ index.md               # landing page portal
    ├─ breadth/               # materi dasar (breadth)
-   │  ├─ algoritma-pemrograman.md
-   │  ├─ oop.md
+   │  ├─ algoritma-python.md
+   │  ├─ oop-java.md
    │  ├─ basis-data.md
    │  ├─ web-basic.md
    │  ├─ mobile-basic.md

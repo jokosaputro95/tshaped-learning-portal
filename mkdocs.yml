@@ -1,0 +1,72 @@
+site_name: "T-Shaped Learning Portal"
+site_description: "Portal pembelajaran berbasis Breadth & Depth untuk S1 Informatika, SI, TI, dan Ilmu Komputer"
+site_author: "Fakultas Ilmu Komputer"
+site_url: https://jokosaputro95.github.io/tshaped-learning-portal
+
+repo_url: https://github.com/jokosaputro95/tshaped-learning-portal
+repo_name: GitHub
+
+theme:
+  name: material
+  language: id
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - content.tabs.link
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: blue
+      accent: indigo
+
+markdown_extensions:
+  - admonition
+  - footnotes
+  - attr_list
+  - def_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences
+  - pymdownx.critic
+  - pymdownx.inlinehilite
+  - pymdownx.highlight
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true # mendukung KaTeX/MathJax untuk rumus
+
+plugins:
+  - search
+  - mermaid2
+  - glightbox
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js
+  - https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js
+  - javascripts/math.js
+
+extra_css:
+  - https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css
+
+nav:
+  - Beranda: index.md
+  - Breadth (Fondasi):
+      - Algoritma & Pemrograman (Python): breadth/algoritma-python.md
+      - PBO (Java): breadth/oop-java.md
+      - Basis Data: breadth/basis-data.md
+      - Web Dasar: breadth/web-basic.md
+      - Mobile Dasar: breadth/mobile-basic.md
+      - Analisis Sistem (UML & BPMN): breadth/analisis-sistem.md
+      - Machine Learning Dasar: breadth/machine-learning-basic.md
+  - Depth (Spesialisasi):
+      - Data & AI: depth/data-ai.md
+      - Software Engineering: depth/software-engineering.md
+      - Mobile Computing: depth/mobile-computing.md
+      - System Analyst & BPMN: depth/system-analyst.md
